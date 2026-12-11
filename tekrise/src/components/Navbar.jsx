@@ -12,8 +12,7 @@ import {
   UsersRound,
   Target,
 } from "lucide-react";
-
-import logo from "../assets/logo.png";
+import logo from "../assets/logos/logo.png";
 import { navigation } from "../data/navigation";
 
 const serviceIcons = {
