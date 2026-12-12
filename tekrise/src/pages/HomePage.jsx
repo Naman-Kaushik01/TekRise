@@ -1,11 +1,12 @@
 import HeroSection from "../sections/home/HeroSection";
+import AboutSection from "../sections/home/AboutSection";
 
 const HomePage = () => {
   return (
     <>
       <HeroSection />
 
-      {/* About Section */}
+      <AboutSection />
 
       {/* Services Section */}
 
