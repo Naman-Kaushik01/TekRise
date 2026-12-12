@@ -1,3 +1,6 @@
+
+import { services } from "./services";
+
 export const navigation = [
   {
     name: "Home",
@@ -10,20 +13,13 @@ export const navigation = [
   {
     name: "Services",
     path: "/services",
-    children: [
-      {
-        name: "Technology Consulting",
-        path: "/services/technology-consulting",
-      },
-      {
-        name: "IT Staffing",
-        path: "/services/it-staffing",
-      },
-      {
-        name: "Talent Acquisition",
-        path: "/services/talent-acquisition",
-      },
-    ],
+
+    children: services.map((service) => ({
+      name: service.title,
+      path: service.path,
+      icon: service.icon,
+      description: service.shortDescription,
+    })),
   },
   {
     name: "Industries",

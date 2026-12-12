@@ -1,3 +1,4 @@
+import { services } from "./services";
 export const company = {
   name: "TekRise",
 
@@ -25,11 +26,7 @@ export const company = {
     "Long-Term Partnerships",
   ],
 
-  services: [
-    "Technology Consulting",
-    "IT Staffing",
-    "Talent Acquisition",
-  ],
+  services: services.map((service) => service.title),
 
   contact: {
     email: "",

@@ -1,7 +1,9 @@
+
 import { Routes, Route } from "react-router-dom";
 
 import MainLayout from "./layouts/MainLayout";
 import HomePage from "./pages/HomePage";
+import { services } from "./data/services";
 
 const ComingSoon = ({ title }) => {
   return (
@@ -45,20 +47,17 @@ function App() {
           element={<ComingSoon title="Our Services" />}
         />
 
-        <Route
-          path="services/technology-consulting"
-          element={<ComingSoon title="Technology Consulting" />}
-        />
+        {/* DYNAMIC SERVICE ROUTES */}
 
-        <Route
-          path="services/it-staffing"
-          element={<ComingSoon title="IT Staffing" />}
-        />
-
-        <Route
-          path="services/talent-acquisition"
-          element={<ComingSoon title="Talent Acquisition" />}
-        />
+        {services.map((service) => (
+          <Route
+            key={service.slug}
+            path={`services/${service.slug}`}
+            element={
+              <ComingSoon title={service.title} />
+            }
+          />
+        ))}
 
         <Route
           path="industries"

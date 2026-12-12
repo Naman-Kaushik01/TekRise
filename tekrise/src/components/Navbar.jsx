@@ -15,22 +15,6 @@ import {
 import logo from "../assets/logos/logo.png";
 import { navigation } from "../data/navigation";
 
-const serviceIcons = {
-  "Technology Consulting": MonitorCog,
-  "IT Staffing": UsersRound,
-  "Talent Acquisition": Target,
-};
-
-const serviceDescriptions = {
-  "Technology Consulting":
-    "Technology solutions tailored to your business.",
-
-  "IT Staffing":
-    "Connect with skilled IT professionals.",
-
-  "Talent Acquisition":
-    "Build exceptional teams for sustainable growth.",
-};
 
 const Navbar = () => {
   const [mobileMenu, setMobileMenu] = useState(false);
@@ -195,7 +179,7 @@ const Navbar = () => {
                             animate={{ opacity: 1, y: 0 }}
                             exit={{ opacity: 0, y: 8 }}
                             transition={{ duration: 0.18 }}
-                            className="absolute top-full left-1/2 -translate-x-1/2 pt-6 w-[360px]"
+                           className="absolute top-full left-1/2 -translate-x-1/2 pt-6 w-[680px]"
                           >
 
                             <div className="bg-white border border-slate-100 shadow-xl rounded-xl p-3">
@@ -206,7 +190,7 @@ const Navbar = () => {
                                 </span>
                               </div>
 
-                              {item.children.map((service) => {
+                              {/* {item.children.map((service) => {
 
                                 const Icon =
                                   serviceIcons[service.name] || Target;
@@ -237,7 +221,51 @@ const Navbar = () => {
 
                                   </Link>
                                 );
-                              })}
+                              })} */}
+
+                              <div className="grid grid-cols-2 gap-2">
+
+                                {item.children.map((service) => {
+
+                                  const Icon = service.icon;
+
+                                  return (
+                                    <Link
+                                      key={service.name}
+                                      to={service.path}
+                                      onClick={() => setServicesOpen(false)}
+                                      className="group flex items-start gap-3 p-3 rounded-lg hover:bg-surface transition-colors"
+                                    >
+
+                                      <div className="w-11 h-11 shrink-0 rounded-lg bg-blue-50 flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-white transition-colors">
+
+                                        <Icon size={21} />
+
+                                      </div>
+
+                                      <div>
+
+                                        <h4 className="text-sm font-bold text-primary group-hover:text-secondary transition-colors">
+
+                                          {service.name}
+
+                                        </h4>
+
+                                        <p className="text-xs text-body mt-1 leading-relaxed">
+
+                                          {service.description}
+
+                                        </p>
+
+                                      </div>
+
+                                    </Link>
+                                  );
+                                })}
+
+                              </div>
+
+
 
                               <div className="border-t border-slate-100 mt-2 pt-3 px-3 pb-2">
 

@@ -1,5 +1,6 @@
 import HeroSection from "../sections/home/HeroSection";
 import AboutSection from "../sections/home/AboutSection";
+import ServicesSection from "../sections/home/ServicesSection";
 
 const HomePage = () => {
   return (
@@ -8,7 +9,7 @@ const HomePage = () => {
 
       <AboutSection />
 
-      {/* Services Section */}
+      <ServicesSection />
 
       {/* Business & Talent Section */}
 
