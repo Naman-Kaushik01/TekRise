@@ -8,15 +8,18 @@ import {
   Mail,
   Phone,
   MapPin,
-  Linkedin,
-  Instagram,
-  Facebook,
 } from "lucide-react";
+
+import {
+  FaLinkedin,
+  FaInstagram,
+  FaFacebook,
+} from "react-icons/fa";
 
 import { company } from "../data/company";
 import { services } from "../data/services";
 
-import logo from "../assets/logo.png";
+import logo from "../assets/logos/logo.png";
 
 const quickLinks = [
   { name: "Home", path: "/" },
@@ -34,22 +37,22 @@ const Footer = () => {
   const socialLinks = company.socialLinks || {};
 
   const socialIcons = [
-    {
-      name: "LinkedIn",
-      icon: Linkedin,
-      url: socialLinks.linkedin,
-    },
-    {
-      name: "Instagram",
-      icon: Instagram,
-      url: socialLinks.instagram,
-    },
-    {
-      name: "Facebook",
-      icon: Facebook,
-      url: socialLinks.facebook,
-    },
-  ].filter((social) => social.url);
+  {
+    name: "LinkedIn",
+    icon: FaLinkedin,
+    url: socialLinks.linkedin,
+  },
+  {
+    name: "Instagram",
+    icon: FaInstagram,
+    url: socialLinks.instagram,
+  },
+  {
+    name: "Facebook",
+    icon: FaFacebook,
+    url: socialLinks.facebook,
+  },
+].filter((social) => social.url);
 
   const scrollToTop = () => {
     const reduceMotion = window.matchMedia(
