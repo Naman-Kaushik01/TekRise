@@ -7,6 +7,7 @@ import WhyChooseUsSection from "../sections/home/WhyChooseUsSection";
 import IndustriesSection from "../sections/home/IndustriesSection";
 import OurApproachSection from "../sections/home/OurApproachSection";
 import CareersSection from "../sections/home/CareersSection";
+import CTASection from "../sections/home/CTASection";
 
 const HomePage = () => {
   return (
@@ -27,7 +28,7 @@ const HomePage = () => {
 
       <CareersSection />
 
-      {/* CTA Section */}
+      <CTASection />
     </>
   );
 };
