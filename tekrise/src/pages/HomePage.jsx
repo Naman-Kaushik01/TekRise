@@ -6,6 +6,7 @@ import BusinessTalentSection from "../sections/home/BusinessTalentSection";
 import WhyChooseUsSection from "../sections/home/WhyChooseUsSection";
 import IndustriesSection from "../sections/home/IndustriesSection";
 import OurApproachSection from "../sections/home/OurApproachSection";
+import CareersSection from "../sections/home/CareersSection";
 
 const HomePage = () => {
   return (
@@ -24,7 +25,7 @@ const HomePage = () => {
 
       <OurApproachSection />
 
-      {/* Careers Section */}
+      <CareersSection />
 
       {/* CTA Section */}
     </>
