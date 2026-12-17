@@ -1,5 +1,6 @@
 
 import { Routes, Route } from "react-router-dom";
+import AboutPage from "./pages/AboutPage";
 
 import MainLayout from "./layouts/MainLayout";
 import HomePage from "./pages/HomePage";
@@ -37,10 +38,7 @@ function App() {
 
         <Route index element={<HomePage />} />
 
-        <Route
-          path="about"
-          element={<ComingSoon title="About Us" />}
-        />
+        <Route path="about" element={<AboutPage />} />
 
         <Route
           path="services"
