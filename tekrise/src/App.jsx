@@ -1,6 +1,7 @@
 
 import { Routes, Route } from "react-router-dom";
 import AboutPage from "./pages/AboutPage";
+import ServicesPage from "./pages/ServicesPage";
 
 import MainLayout from "./layouts/MainLayout";
 import HomePage from "./pages/HomePage";
@@ -40,10 +41,7 @@ function App() {
 
         <Route path="about" element={<AboutPage />} />
 
-        <Route
-          path="services"
-          element={<ComingSoon title="Our Services" />}
-        />
+        <Route path="services" element={<ServicesPage />}/>
 
         {/* DYNAMIC SERVICE ROUTES */}
 
