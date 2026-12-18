@@ -2,7 +2,7 @@
 import { Routes, Route } from "react-router-dom";
 import AboutPage from "./pages/AboutPage";
 import ServicesPage from "./pages/ServicesPage";
-
+import ServicePage from "./pages/ServicePage";
 import MainLayout from "./layouts/MainLayout";
 import HomePage from "./pages/HomePage";
 import { services } from "./data/services";
@@ -45,15 +45,10 @@ function App() {
 
         {/* DYNAMIC SERVICE ROUTES */}
 
-        {services.map((service) => (
-          <Route
-            key={service.slug}
-            path={`services/${service.slug}`}
-            element={
-              <ComingSoon title={service.title} />
-            }
-          />
-        ))}
+        <Route
+          path="services/:slug"
+          element={<ServicePage />}
+        />
 
         <Route
           path="industries"
