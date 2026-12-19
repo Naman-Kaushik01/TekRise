@@ -23,6 +23,10 @@ import {
   Building2,
   Globe,
   Settings,
+  HeartPulse,
+  Stethoscope,
+  HeartHandshake,
+  Activity,
 } from "lucide-react";
 
 import itStaffingImage from "../assets/images/services/it-staffing.webp";
@@ -34,6 +38,8 @@ import technologyConsultingImage from "../assets/images/services/technology-cons
 import workforceSolutionsImage from "../assets/images/services/workforce-solutions.webp";
 
 import softwareDevelopmentImage from "../assets/images/services/software-development.webp";
+
+import healthcareStaffingImage from "../assets/images/services/healthcare-staffing.webp";
 
 export const serviceDetails = {
   "it-staffing": {
@@ -1185,6 +1191,238 @@ export const serviceDetails = {
       "Partner with TekRise to explore customized software development solutions that transform your business requirements into reliable, scalable, and meaningful digital products.",
 
     buttonText: "Discuss Your Software Project",
+  },
+},
+
+"healthcare-staffing": {
+  // ================= HERO =================
+
+  hero: {
+    title: "Exceptional Talent.",
+
+    highlight: "Better Healthcare.",
+
+    description:
+      "Connect your healthcare organization with qualified professionals through customized staffing solutions designed around your workforce requirements, operational priorities, and commitment to quality care.",
+  },
+
+  // ================= OVERVIEW =================
+
+  overview: {
+    title: "Connecting Care.",
+
+    highlight: "Empowering Healthcare.",
+
+    paragraphs: [
+      "Healthcare organizations depend on skilled, compassionate, and qualified professionals to support patient care, operational efficiency, and essential healthcare services.",
+
+      "At TekRise, our healthcare staffing approach focuses on understanding the unique workforce requirements of hospitals, clinics, diagnostic centers, and other healthcare organizations to identify suitable professional talent.",
+
+      "From clinical and nursing professionals to allied healthcare specialists and administrative personnel, we aim to support healthcare organizations through flexible recruitment and workforce solutions aligned with their operational needs and applicable professional requirements.",
+    ],
+
+    image: healthcareStaffingImage,
+
+    imageAlt:
+      "Healthcare recruitment consultant discussing workforce requirements with doctors, nurses, and healthcare administrators",
+
+    highlights: [
+      "Qualified Healthcare Professionals",
+      "Flexible Healthcare Staffing Models",
+      "Credential-Focused Candidate Screening",
+      "Long-Term Healthcare Partnerships",
+    ],
+  },
+
+  // ================= KEY OFFERINGS =================
+
+  offerings: [
+    {
+      icon: HeartPulse,
+
+      title: "Healthcare Recruitment",
+
+      description:
+        "Identify healthcare professionals aligned with your organization's workforce requirements, role responsibilities, professional qualifications, and operational objectives.",
+    },
+
+    {
+      icon: Stethoscope,
+
+      title: "Clinical Staffing",
+
+      description:
+        "Support the identification of qualified clinical professionals for healthcare facilities based on required specialties, experience, professional credentials, and applicable licensing requirements.",
+    },
+
+    {
+      icon: HeartHandshake,
+
+      title: "Nursing Professionals",
+
+      description:
+        "Connect with suitably qualified nursing professionals according to patient care environments, departmental requirements, experience, and applicable professional registration standards.",
+    },
+
+    {
+      icon: Activity,
+
+      title: "Allied Healthcare Staffing",
+
+      description:
+        "Explore recruitment solutions for allied healthcare professionals, including laboratory technicians, physiotherapists, radiology professionals, and other specialized healthcare support roles.",
+    },
+
+    {
+      icon: Building2,
+
+      title: "Healthcare Administration Staffing",
+
+      description:
+        "Identify administrative and operational professionals who can support healthcare facility management, patient coordination, medical records, and essential business operations.",
+    },
+
+    {
+      icon: UsersRound,
+
+      title: "Flexible Healthcare Workforce",
+
+      description:
+        "Explore adaptable staffing arrangements designed around temporary workforce requirements, departmental needs, ongoing healthcare operations, and long-term organizational growth.",
+    },
+  ],
+
+  // ================= BUSINESS BENEFITS =================
+
+  benefits: [
+    {
+      icon: Award,
+
+      title: "Qualified Professionals",
+
+      description:
+        "Identify healthcare professionals whose qualifications, experience, and professional capabilities align with specific organizational and role requirements.",
+    },
+
+    {
+      icon: RefreshCw,
+
+      title: "Workforce Flexibility",
+
+      description:
+        "Adapt healthcare staffing arrangements according to changing departmental requirements, operational demands, and workforce availability.",
+    },
+
+    {
+      icon: ShieldCheck,
+
+      title: "Credential-Focused Screening",
+
+      description:
+        "Support recruitment decisions through candidate qualification reviews and credential checks appropriate to the role and agreed engagement scope.",
+    },
+
+    {
+      icon: Zap,
+
+      title: "Operational Continuity",
+
+      description:
+        "Address workforce capability gaps and support continuity of healthcare operations through suitable resource planning and recruitment solutions.",
+    },
+  ],
+
+  // ================= INDUSTRIES =================
+
+  industries: [
+    "Healthcare",
+  ],
+
+  // ================= FAQs =================
+
+  faqs: [
+    {
+      question:
+        "What healthcare staffing services does TekRise offer?",
+
+      answer:
+        "Our proposed healthcare staffing solutions include healthcare recruitment, clinical staffing, nursing recruitment, allied healthcare staffing, healthcare administration staffing, and flexible workforce solutions. Specific engagement options can be discussed according to your requirements.",
+    },
+
+    {
+      question:
+        "What types of healthcare professionals can TekRise help recruit?",
+
+      answer:
+        "Depending on the engagement, recruitment requirements may include doctors, nurses, laboratory technicians, physiotherapists, radiology professionals, healthcare administrators, and other clinical or non-clinical professionals.",
+    },
+
+    {
+      question:
+        "What types of healthcare organizations can you support?",
+
+      answer:
+        "Healthcare staffing solutions can be tailored to hospitals, clinics, diagnostic centers, rehabilitation facilities, healthcare service providers, and other organizations with healthcare workforce requirements.",
+    },
+
+    {
+      question:
+        "How are healthcare professional credentials evaluated?",
+
+      answer:
+        "Candidate screening can include reviewing professional qualifications, relevant experience, registration documents, and role-specific credentials. Verification responsibilities and applicable licensing requirements must be established before placement.",
+    },
+
+    {
+      question:
+        "Do you offer temporary and permanent healthcare staffing?",
+
+      answer:
+        "Our proposed staffing approach accommodates both temporary workforce requirements and long-term recruitment needs. Specific engagement models depend on organizational requirements and applicable employment regulations.",
+    },
+
+    {
+      question:
+        "Can TekRise support specialized healthcare recruitment?",
+
+      answer:
+        "Specialized recruitment requirements can be discussed based on the required clinical specialty, professional experience, qualifications, registration requirements, and candidate availability.",
+    },
+
+    {
+      question:
+        "How long does healthcare recruitment take?",
+
+      answer:
+        "Recruitment timelines depend on the role, required qualifications, candidate availability, credential verification, and organizational selection process. Expected timelines can be discussed after understanding your requirements.",
+    },
+
+    {
+      question:
+        "How much do healthcare staffing services cost?",
+
+      answer:
+        "Pricing depends on the required professional expertise, staffing model, engagement duration, workforce size, location, and recruitment requirements. Contact our team to discuss a customized staffing solution.",
+    },
+
+    {
+      question:
+        "How can we get started with TekRise?",
+
+      answer:
+        "Contact our team and share your healthcare workforce requirements, required professional qualifications, departmental needs, preferred engagement model, and expected timelines. We can then discuss suitable recruitment options.",
+    },
+  ],
+
+  // ================= CTA =================
+
+  cta: {
+    title: "Build a Stronger Healthcare Workforce.",
+
+    description:
+      "Partner with TekRise to explore healthcare staffing solutions aligned with your organization's workforce requirements, operational priorities, and commitment to quality healthcare.",
+
+    buttonText: "Discuss Your Healthcare Staffing Needs",
   },
 },
 };
