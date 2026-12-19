@@ -9,9 +9,13 @@ import {
   Clock,
   TrendingUp,
   Target,
+  ClipboardCheck,
+  Award,
 } from "lucide-react";
 
 import itStaffingImage from "../assets/images/services/it-staffing.webp";
+
+import talentAcquisitionImage from "../assets/images/services/talent-acquisition.webp";
 
 export const serviceDetails = {
   "it-staffing": {
@@ -232,4 +236,235 @@ export const serviceDetails = {
       buttonText: "Discuss Your Staffing Needs",
     },
   },
+
+
+"talent-acquisition": {
+  // ================= HERO =================
+
+  hero: {
+    title: "Exceptional Talent.",
+
+    highlight: "Extraordinary Possibilities.",
+
+    description:
+      "Connect your organization with the right professionals through strategic talent acquisition solutions aligned with your business objectives, organizational culture, and long-term growth.",
+  },
+
+  // ================= OVERVIEW =================
+
+  overview: {
+    title: "Finding Talent.",
+
+    highlight: "Building Futures.",
+
+    paragraphs: [
+      "Successful organizations are built by talented people. Identifying, attracting, and selecting the right professionals is essential for achieving sustainable business growth and maintaining a competitive advantage.",
+
+      "At TekRise, our talent acquisition approach focuses on understanding your organization's hiring requirements, business objectives, and workplace culture to identify professionals who can contribute meaningful value.",
+
+      "From individual recruitment requirements to strategic workforce expansion, we aim to simplify the hiring journey through targeted talent sourcing, candidate evaluation, and collaborative recruitment solutions.",
+    ],
+
+    image: talentAcquisitionImage,
+
+    imageAlt:
+      "Talent acquisition consultants reviewing candidate profiles and discussing recruitment strategies",
+
+    highlights: [
+      "Strategic Recruitment Solutions",
+      "Targeted Talent Identification",
+      "Candidate Quality & Alignment",
+      "Long-Term Hiring Partnerships",
+    ],
+  },
+
+  // ================= KEY OFFERINGS =================
+
+  offerings: [
+    {
+      icon: Target,
+
+      title: "Strategic Recruitment",
+
+      description:
+        "Develop recruitment strategies aligned with your organization's business objectives, hiring priorities, workforce requirements, and long-term growth plans.",
+    },
+
+    {
+      icon: Search,
+
+      title: "Talent Identification",
+
+      description:
+        "Identify relevant professionals through targeted talent sourcing based on qualifications, industry experience, professional capabilities, and role requirements.",
+    },
+
+    {
+      icon: ClipboardCheck,
+
+      title: "Candidate Screening",
+
+      description:
+        "Evaluate candidate profiles, qualifications, experience, and role suitability to support informed hiring decisions and effective candidate selection.",
+    },
+
+    {
+      icon: UserCheck,
+
+      title: "Permanent Recruitment",
+
+      description:
+        "Connect with qualified professionals who align with your organization's culture, operational requirements, and long-term employment objectives.",
+    },
+
+    {
+      icon: BriefcaseBusiness,
+
+      title: "Executive Search",
+
+      description:
+        "Support the identification of experienced leadership professionals and specialized senior-level candidates aligned with strategic organizational requirements.",
+    },
+
+    {
+      icon: UsersRound,
+
+      title: "Talent Pipeline Development",
+
+      description:
+        "Build a structured approach to identifying potential candidates for current and future workforce requirements, supporting proactive recruitment planning.",
+    },
+  ],
+
+  // ================= BUSINESS BENEFITS =================
+
+  benefits: [
+    {
+      icon: Award,
+
+      title: "Quality Candidates",
+
+      description:
+        "Identify professionals whose qualifications, capabilities, and experience align with your organization's hiring requirements.",
+    },
+
+    {
+      icon: Clock,
+
+      title: "Efficient Recruitment",
+
+      description:
+        "Streamline talent sourcing, candidate screening, and recruitment coordination to simplify your hiring activities.",
+    },
+
+    {
+      icon: Target,
+
+      title: "Strategic Alignment",
+
+      description:
+        "Align recruitment decisions with your business objectives, organizational culture, and long-term workforce strategy.",
+    },
+
+    {
+      icon: TrendingUp,
+
+      title: "Sustainable Growth",
+
+      description:
+        "Build capable teams that contribute to organizational development, operational effectiveness, and future business opportunities.",
+    },
+  ],
+
+  // ================= INDUSTRIES =================
+
+  industries: [
+    "Information Technology",
+    "Healthcare",
+    "Banking & Finance",
+    "Manufacturing",
+    "Professional Services",
+    "Retail & E-Commerce",
+  ],
+
+  // ================= FAQs =================
+
+  faqs: [
+    {
+      question:
+        "What is talent acquisition?",
+
+      answer:
+        "Talent acquisition is a strategic approach to identifying, attracting, evaluating, and recruiting qualified professionals based on an organization's current and future workforce requirements.",
+    },
+
+    {
+      question:
+        "How is talent acquisition different from staffing?",
+
+      answer:
+        "Staffing often focuses on fulfilling immediate workforce requirements, while talent acquisition generally takes a broader, long-term approach to recruitment, candidate alignment, workforce planning, and organizational growth.",
+    },
+
+    {
+      question:
+        "What talent acquisition services does TekRise offer?",
+
+      answer:
+        "Our proposed solutions include strategic recruitment, talent identification, candidate screening, permanent recruitment, executive search, and talent pipeline development. Specific services can be discussed based on your hiring requirements.",
+    },
+
+    {
+      question:
+        "Do you provide executive search services?",
+
+      answer:
+        "Executive search can support organizations in identifying experienced leadership professionals and senior-level specialists. Engagement scope and candidate requirements can be discussed with our team.",
+    },
+
+    {
+      question:
+        "How do you evaluate candidate suitability?",
+
+      answer:
+        "Our approach focuses on reviewing relevant qualifications, professional experience, role requirements, and candidate alignment with the organization's expectations. Additional assessment requirements can be discussed during the engagement.",
+    },
+
+    {
+      question:
+        "Can TekRise support recruitment across different industries?",
+
+      answer:
+        "Our talent acquisition approach is designed to accommodate diverse business environments. Industry-specific requirements, professional qualifications, and recruitment capabilities can be discussed with our team.",
+    },
+
+    {
+      question:
+        "How long does the recruitment process take?",
+
+      answer:
+        "Recruitment timelines depend on the role, required experience, candidate availability, hiring complexity, and selection process. Expected timelines can be discussed after understanding your requirements.",
+    },
+
+    {
+      question:
+        "How can we get started with TekRise?",
+
+      answer:
+        "Contact our team through the website and share your hiring requirements, preferred candidate qualifications, role responsibilities, and expected timelines. We can then discuss suitable recruitment solutions.",
+    },
+  ],
+
+  // ================= CTA =================
+
+  cta: {
+    title: "Great Businesses Begin With Great People.",
+
+    description:
+      "Partner with TekRise to explore strategic talent acquisition solutions and build teams aligned with your organization's vision.",
+
+    buttonText: "Find Your Next Great Hire",
+  },
+},
+
 };
