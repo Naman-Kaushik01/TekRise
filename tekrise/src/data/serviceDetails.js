@@ -27,6 +27,10 @@ import {
   Stethoscope,
   HeartHandshake,
   Activity,
+  BrainCircuit,
+  Bot,
+  ChartNoAxesCombined,
+  MessagesSquare,
 } from "lucide-react";
 
 import itStaffingImage from "../assets/images/services/it-staffing.webp";
@@ -40,6 +44,8 @@ import workforceSolutionsImage from "../assets/images/services/workforce-solutio
 import softwareDevelopmentImage from "../assets/images/services/software-development.webp";
 
 import healthcareStaffingImage from "../assets/images/services/healthcare-staffing.webp";
+
+import aiEngineeringImage from "../assets/images/services/ai-engineering.webp";
 
 export const serviceDetails = {
   "it-staffing": {
@@ -1425,4 +1431,253 @@ export const serviceDetails = {
     buttonText: "Discuss Your Healthcare Staffing Needs",
   },
 },
+
+
+"ai-engineering": {
+  // ================= HERO =================
+
+  hero: {
+    title: "Intelligent Solutions.",
+
+    highlight: "Limitless Innovation.",
+
+    description:
+      "Unlock new possibilities with artificial intelligence engineering solutions designed to automate complex processes, enhance decision-making, improve productivity, and support meaningful business transformation.",
+  },
+
+  // ================= OVERVIEW =================
+
+  overview: {
+    title: "Engineering Intelligence.",
+
+    highlight: "Empowering Innovation.",
+
+    paragraphs: [
+      "Artificial intelligence is transforming how organizations operate, innovate, and deliver value. Businesses can leverage intelligent technologies to automate repetitive activities, uncover meaningful insights, and create more personalized digital experiences.",
+
+      "At TekRise, our AI engineering approach focuses on combining modern artificial intelligence technologies, software engineering practices, and business understanding to develop intelligent solutions aligned with real-world requirements.",
+
+      "From generative AI applications and machine learning models to intelligent agents, natural language processing, and enterprise AI integration, we focus on building practical, scalable, and responsible AI-powered solutions that support evolving business needs.",
+    ],
+
+    image: aiEngineeringImage,
+
+    imageAlt:
+      "Artificial intelligence engineers collaborating on machine learning models and intelligent enterprise applications",
+
+    highlights: [
+      "Customized AI-Powered Solutions",
+      "Generative AI & Machine Learning",
+      "Intelligent Business Automation",
+      "Scalable & Responsible AI Engineering",
+    ],
+  },
+
+  // ================= KEY OFFERINGS =================
+
+  offerings: [
+    {
+      icon: BrainCircuit,
+
+      title: "Generative AI Solutions",
+
+      description:
+        "Develop intelligent applications powered by generative AI and large language models to support content generation, enterprise knowledge retrieval, document processing, and personalized digital experiences.",
+    },
+
+    {
+      icon: ChartNoAxesCombined,
+
+      title: "Machine Learning Development",
+
+      description:
+        "Design and develop machine learning solutions for predictive analytics, classification, recommendation systems, pattern recognition, and data-driven business applications.",
+    },
+
+    {
+      icon: Bot,
+
+      title: "AI Agents & Assistants",
+
+      description:
+        "Build intelligent AI assistants, conversational applications, and task-oriented agents designed to support customer interactions, internal workflows, and business productivity with appropriate human oversight.",
+    },
+
+    {
+      icon: Workflow,
+
+      title: "Intelligent Automation",
+
+      description:
+        "Explore AI-powered automation solutions that streamline repetitive business activities, document processing, information extraction, and operational workflows.",
+    },
+
+    {
+      icon: MessagesSquare,
+
+      title: "Natural Language Processing",
+
+      description:
+        "Develop language-based applications for text classification, semantic search, sentiment analysis, document summarization, information extraction, and conversational experiences.",
+    },
+
+    {
+      icon: Cloud,
+
+      title: "AI Integration & Deployment",
+
+      description:
+        "Integrate artificial intelligence capabilities into existing applications, enterprise platforms, APIs, and cloud environments with appropriate evaluation, monitoring, and security considerations.",
+    },
+  ],
+
+  // ================= BUSINESS BENEFITS =================
+
+  benefits: [
+    {
+      icon: Zap,
+
+      title: "Enhanced Productivity",
+
+      description:
+        "Reduce repetitive manual activities and support employee productivity through intelligent automation and AI-powered digital assistants.",
+    },
+
+    {
+      icon: ChartNoAxesCombined,
+
+      title: "Data-Driven Decisions",
+
+      description:
+        "Identify meaningful patterns, insights, and predictions from available business data to support informed decision-making.",
+    },
+
+    {
+      icon: TrendingUp,
+
+      title: "Scalable AI Solutions",
+
+      description:
+        "Develop intelligent applications with flexible architectures designed to accommodate evolving workloads, business requirements, and future capabilities.",
+    },
+
+    {
+      icon: Lightbulb,
+
+      title: "Accelerated Innovation",
+
+      description:
+        "Explore new opportunities for product development, personalized experiences, process improvement, and business innovation through artificial intelligence.",
+    },
+  ],
+
+  // ================= INDUSTRIES =================
+
+  industries: [
+    "Information Technology",
+    "Healthcare",
+    "Banking & Finance",
+    "Manufacturing",
+    "Retail & E-Commerce",
+    "Education",
+    "Logistics & Supply Chain",
+    "Professional Services",
+  ],
+
+  // ================= FAQs =================
+
+  faqs: [
+    {
+      question:
+        "What AI engineering services does TekRise offer?",
+
+      answer:
+        "Our proposed AI engineering capabilities include generative AI development, machine learning, AI agents and assistants, intelligent automation, natural language processing, and enterprise AI integration. Specific project requirements can be discussed with our team.",
+    },
+
+    {
+      question:
+        "Can TekRise develop custom AI agents and chatbots?",
+
+      answer:
+        "Custom AI agents and conversational applications can be designed to support customer service, enterprise knowledge retrieval, internal workflows, and task automation. Capabilities and human oversight requirements are defined according to the project scope.",
+    },
+
+    {
+      question:
+        "What is Generative AI development?",
+
+      answer:
+        "Generative AI development involves building applications that use artificial intelligence models to generate or transform content, answer questions, summarize information, and support intelligent interactions based on user requirements.",
+    },
+
+    {
+      question:
+        "Can AI be integrated with our existing software applications?",
+
+      answer:
+        "AI capabilities can be integrated into existing software applications through APIs, model services, enterprise data platforms, and customized application components. Integration feasibility depends on your existing technology environment.",
+    },
+
+    {
+      question:
+        "Do you develop Retrieval-Augmented Generation applications?",
+
+      answer:
+        "Retrieval-Augmented Generation, commonly known as RAG, can support AI applications that retrieve relevant information from approved enterprise knowledge sources before generating responses. Suitable architecture and data access requirements can be evaluated during project planning.",
+    },
+
+    {
+      question:
+        "What technologies do you use for AI development?",
+
+      answer:
+        "Technology selection depends on the project requirements and can involve machine learning frameworks, large language models, vector databases, AI orchestration frameworks, cloud platforms, and customized software engineering technologies.",
+    },
+
+    {
+      question:
+        "How do you address AI security and data privacy?",
+
+      answer:
+        "AI engineering projects should incorporate appropriate data access controls, privacy considerations, secure integration practices, model evaluation, monitoring, and human oversight. Specific safeguards and compliance requirements are defined according to the use case.",
+    },
+
+    {
+      question:
+        "How long does it take to develop an AI application?",
+
+      answer:
+        "AI development timelines depend on the use case, data availability, model requirements, integration complexity, evaluation needs, and deployment scope. Estimated milestones can be discussed after assessing your requirements.",
+    },
+
+    {
+      question:
+        "How much does AI engineering cost?",
+
+      answer:
+        "AI development costs depend on project complexity, model selection, data preparation, infrastructure requirements, integration needs, and ongoing maintenance. Contact our team to discuss a customized project estimate.",
+    },
+
+    {
+      question:
+        "How can we start an AI project with TekRise?",
+
+      answer:
+        "Contact our team and share your business challenges, potential AI use cases, available data, existing technology environment, and expected outcomes. We can then discuss suitable AI engineering approaches and engagement options.",
+    },
+  ],
+
+  // ================= CTA =================
+
+  cta: {
+    title: "Let's Build the Intelligent Future.",
+
+    description:
+      "Partner with TekRise to explore artificial intelligence, intelligent automation, and innovative AI-powered applications aligned with your business objectives.",
+
+    buttonText: "Discuss Your AI Project",
+  },
+},
+
 };
