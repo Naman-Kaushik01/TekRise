@@ -1,4 +1,3 @@
-
 import {
   BriefcaseBusiness,
   UserCheck,
@@ -18,6 +17,8 @@ import {
   Zap,
   Lightbulb,
   ShieldCheck,
+  ClipboardList,
+  Wallet,
 } from "lucide-react";
 
 import itStaffingImage from "../assets/images/services/it-staffing.webp";
@@ -25,6 +26,8 @@ import itStaffingImage from "../assets/images/services/it-staffing.webp";
 import talentAcquisitionImage from "../assets/images/services/talent-acquisition.webp";
 
 import technologyConsultingImage from "../assets/images/services/technology-consulting.webp";
+
+import workforceSolutionsImage from "../assets/images/services/workforce-solutions.webp";
 
 export const serviceDetails = {
   "it-staffing": {
@@ -709,4 +712,234 @@ export const serviceDetails = {
 },
 
 
+"workforce-solutions": {
+  // ================= HERO =================
+
+  hero: {
+    title: "Flexible Workforce.",
+
+    highlight: "Stronger Business.",
+
+    description:
+      "Build adaptable, scalable, and capable teams through customized workforce solutions designed to support your evolving business requirements, operational priorities, and long-term growth.",
+  },
+
+  // ================= OVERVIEW =================
+
+  overview: {
+    title: "The Right Workforce.",
+
+    highlight: "For Every Business Need.",
+
+    paragraphs: [
+      "In a constantly evolving business environment, organizations need workforce strategies that can adapt to changing market conditions, project requirements, and operational demands.",
+
+      "At TekRise, our workforce solutions focus on helping businesses identify, plan, and access suitable professional resources aligned with their organizational objectives and workforce requirements.",
+
+      "Whether your organization needs additional resources for a specific project, flexible staffing arrangements, dedicated teams, or long-term workforce expansion, our collaborative approach focuses on building solutions around your unique business needs.",
+    ],
+
+    image: workforceSolutionsImage,
+
+    imageAlt:
+      "Business professionals collaborating on workforce planning and resource management strategies",
+
+    highlights: [
+      "Strategic Workforce Planning",
+      "Flexible Resource Engagement",
+      "Scalable Team Solutions",
+      "Business-Aligned Workforce Strategies",
+    ],
+  },
+
+  // ================= KEY OFFERINGS =================
+
+  offerings: [
+    {
+      icon: ClipboardList,
+
+      title: "Strategic Workforce Planning",
+
+      description:
+        "Develop workforce strategies aligned with your business objectives, resource requirements, operational priorities, and future organizational growth plans.",
+    },
+
+    {
+      icon: UsersRound,
+
+      title: "Flexible Staffing Solutions",
+
+      description:
+        "Explore flexible staffing arrangements designed to accommodate changing workforce demands, temporary requirements, and evolving business conditions.",
+    },
+
+    {
+      icon: Network,
+
+      title: "Team Augmentation",
+
+      description:
+        "Extend your existing teams with additional skilled professionals to address capability gaps, support project requirements, and strengthen operational capacity.",
+    },
+
+    {
+      icon: UserCheck,
+
+      title: "Dedicated Resource Management",
+
+      description:
+        "Explore dedicated resource engagement models that support ongoing business activities, project continuity, and specialized operational requirements.",
+    },
+
+    {
+      icon: BriefcaseBusiness,
+
+      title: "Project-Based Workforce Solutions",
+
+      description:
+        "Access relevant professional resources based on specific project objectives, required capabilities, engagement duration, and delivery requirements.",
+    },
+
+    {
+      icon: TrendingUp,
+
+      title: "Scalable Workforce Solutions",
+
+      description:
+        "Develop adaptable workforce models that allow organizations to adjust their resource capacity according to business growth and changing operational needs.",
+    },
+  ],
+
+  // ================= BUSINESS BENEFITS =================
+
+  benefits: [
+    {
+      icon: RefreshCw,
+
+      title: "Workforce Flexibility",
+
+      description:
+        "Adapt your workforce arrangements to changing project demands, business priorities, and operational requirements.",
+    },
+
+    {
+      icon: TrendingUp,
+
+      title: "Business Scalability",
+
+      description:
+        "Explore scalable resource engagement models that support business expansion and evolving organizational needs.",
+    },
+
+    {
+      icon: Wallet,
+
+      title: "Resource Optimization",
+
+      description:
+        "Align workforce investments and resource allocation with actual business requirements and operational priorities.",
+    },
+
+    {
+      icon: Zap,
+
+      title: "Operational Efficiency",
+
+      description:
+        "Address workforce capability gaps and support efficient business operations through appropriate resource planning and team alignment.",
+    },
+  ],
+
+  // ================= INDUSTRIES =================
+
+  industries: [
+    "Information Technology",
+    "Healthcare",
+    "Banking & Finance",
+    "Manufacturing",
+    "Retail & E-Commerce",
+    "Logistics & Supply Chain",
+    "Professional Services",
+    "Telecommunications",
+  ],
+
+  // ================= FAQs =================
+
+  faqs: [
+    {
+      question:
+        "What are workforce solutions?",
+
+      answer:
+        "Workforce solutions help organizations plan, access, and manage professional resources according to their operational requirements, project objectives, and long-term business goals. They can include flexible staffing, team augmentation, and workforce planning.",
+    },
+
+    {
+      question:
+        "How can workforce solutions benefit my business?",
+
+      answer:
+        "Workforce solutions can help businesses adapt to changing resource requirements, address capability gaps, optimize workforce allocation, and support operational efficiency without relying exclusively on permanent hiring.",
+    },
+
+    {
+      question:
+        "What workforce solutions does TekRise offer?",
+
+      answer:
+        "Our proposed workforce solutions include strategic workforce planning, flexible staffing, team augmentation, dedicated resource management, project-based workforce solutions, and scalable workforce models. Engagement options can be discussed based on your requirements.",
+    },
+
+    {
+      question:
+        "Can TekRise help scale our existing teams?",
+
+      answer:
+        "Team augmentation and scalable workforce solutions are designed to help organizations explore additional professional resources according to changing project requirements, workload, and business expansion needs.",
+    },
+
+    {
+      question:
+        "What is the difference between staffing and workforce solutions?",
+
+      answer:
+        "Staffing primarily focuses on identifying and recruiting professionals for specific roles, while workforce solutions take a broader approach that can include resource planning, workforce flexibility, team augmentation, and long-term workforce strategies.",
+    },
+
+    {
+      question:
+        "Do you support short-term and long-term workforce requirements?",
+
+      answer:
+        "Our workforce approach is designed to accommodate both project-based requirements and ongoing resource needs. Specific engagement models and durations can be discussed according to your business objectives.",
+    },
+
+    {
+      question:
+        "How much do workforce solutions cost?",
+
+      answer:
+        "Pricing depends on the required professional capabilities, workforce size, engagement duration, resource model, and overall scope of requirements. Contact our team to discuss a customized solution.",
+    },
+
+    {
+      question:
+        "How can we get started with TekRise?",
+
+      answer:
+        "Contact our team and share your workforce requirements, existing team structure, required capabilities, project objectives, and expected timelines. We can then discuss suitable workforce engagement options.",
+    },
+  ],
+
+  // ================= CTA =================
+
+  cta: {
+    title: "Build a Workforce Ready for Tomorrow.",
+
+    description:
+      "Partner with TekRise to explore flexible, scalable, and business-aligned workforce solutions designed around your organization's evolving needs.",
+
+    buttonText: "Discuss Your Workforce Needs",
+  },
+},
 };
