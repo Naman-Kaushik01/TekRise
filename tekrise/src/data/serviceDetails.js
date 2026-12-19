@@ -19,6 +19,10 @@ import {
   ShieldCheck,
   ClipboardList,
   Wallet,
+  Code2,
+  Building2,
+  Globe,
+  Settings,
 } from "lucide-react";
 
 import itStaffingImage from "../assets/images/services/it-staffing.webp";
@@ -28,6 +32,8 @@ import talentAcquisitionImage from "../assets/images/services/talent-acquisition
 import technologyConsultingImage from "../assets/images/services/technology-consulting.webp";
 
 import workforceSolutionsImage from "../assets/images/services/workforce-solutions.webp";
+
+import softwareDevelopmentImage from "../assets/images/services/software-development.webp";
 
 export const serviceDetails = {
   "it-staffing": {
@@ -940,6 +946,245 @@ export const serviceDetails = {
       "Partner with TekRise to explore flexible, scalable, and business-aligned workforce solutions designed around your organization's evolving needs.",
 
     buttonText: "Discuss Your Workforce Needs",
+  },
+},
+
+"software-development": {
+  // ================= HERO =================
+
+  hero: {
+    title: "Engineering Ideas.",
+
+    highlight: "Delivering Innovation.",
+
+    description:
+      "Transform your business ideas into scalable, reliable, and customized software solutions designed to improve operational efficiency, enhance digital experiences, and support sustainable business growth.",
+  },
+
+  // ================= OVERVIEW =================
+
+  overview: {
+    title: "Built for Today.",
+
+    highlight: "Designed for Tomorrow.",
+
+    paragraphs: [
+      "Software is at the heart of modern business innovation. Organizations need reliable, scalable, and adaptable applications that address real business challenges and deliver meaningful value to their users.",
+
+      "At TekRise, our software development approach combines modern engineering practices, business understanding, and collaborative development to create solutions aligned with your organization's unique requirements.",
+
+      "From custom business applications and enterprise platforms to full-stack web development, API integration, and software modernization, we focus on building maintainable digital solutions that support evolving business needs.",
+    ],
+
+    image: softwareDevelopmentImage,
+
+    imageAlt:
+      "Software engineers collaborating on enterprise application development in a modern technology office",
+
+    highlights: [
+      "Customized Software Solutions",
+      "Modern Engineering Practices",
+      "Scalable Application Architecture",
+      "Quality-Focused Development",
+    ],
+  },
+
+  // ================= KEY OFFERINGS =================
+
+  offerings: [
+    {
+      icon: Code2,
+
+      title: "Custom Software Development",
+
+      description:
+        "Design and develop customized software applications tailored to your business processes, operational requirements, user expectations, and long-term organizational objectives.",
+    },
+
+    {
+      icon: Building2,
+
+      title: "Enterprise Application Development",
+
+      description:
+        "Build scalable enterprise applications that support business operations, workflow management, data processing, and collaboration across organizational departments.",
+    },
+
+    {
+      icon: Globe,
+
+      title: "Full-Stack Web Development",
+
+      description:
+        "Develop responsive and user-focused web applications using modern frontend frameworks, backend technologies, databases, and maintainable application architectures.",
+    },
+
+    {
+      icon: Workflow,
+
+      title: "API Development & Integration",
+
+      description:
+        "Design and integrate application programming interfaces that connect software systems, third-party services, databases, and enterprise platforms for efficient information exchange.",
+    },
+
+    {
+      icon: RefreshCw,
+
+      title: "Software Modernization",
+
+      description:
+        "Evaluate and modernize existing software applications through architecture improvements, technology upgrades, code refactoring, and migration to suitable modern platforms.",
+    },
+
+    {
+      icon: Settings,
+
+      title: "Software Maintenance & Support",
+
+      description:
+        "Support the ongoing improvement of software applications through issue resolution, performance optimization, feature enhancements, and planned maintenance activities.",
+    },
+  ],
+
+  // ================= BUSINESS BENEFITS =================
+
+  benefits: [
+    {
+      icon: TrendingUp,
+
+      title: "Scalable Architecture",
+
+      description:
+        "Build software applications with architectures designed to accommodate evolving workloads, additional features, and future business requirements.",
+    },
+
+    {
+      icon: ShieldCheck,
+
+      title: "Security & Reliability",
+
+      description:
+        "Incorporate appropriate security practices, testing strategies, and maintainable engineering standards throughout the software development lifecycle.",
+    },
+
+    {
+      icon: Zap,
+
+      title: "Operational Efficiency",
+
+      description:
+        "Streamline business workflows and reduce repetitive manual activities through customized software applications and technology integration.",
+    },
+
+    {
+      icon: Target,
+
+      title: "Customized Business Solutions",
+
+      description:
+        "Develop software around your organization's specific challenges, business processes, operational priorities, and user requirements.",
+    },
+  ],
+
+  // ================= INDUSTRIES =================
+
+  industries: [
+    "Information Technology",
+    "Healthcare",
+    "Banking & Finance",
+    "Manufacturing",
+    "Retail & E-Commerce",
+    "Education",
+    "Logistics & Supply Chain",
+    "Professional Services",
+  ],
+
+  // ================= FAQs =================
+
+  faqs: [
+    {
+      question:
+        "What software development services does TekRise offer?",
+
+      answer:
+        "Our proposed software development capabilities include custom software development, enterprise applications, full-stack web development, API development and integration, software modernization, and application maintenance. Specific project requirements can be discussed with our team.",
+    },
+
+    {
+      question:
+        "Can TekRise develop customized enterprise applications?",
+
+      answer:
+        "Custom enterprise application development can support business workflows, operational processes, data management, internal collaboration, and organization-specific requirements. The application scope is defined according to your business objectives.",
+    },
+
+    {
+      question:
+        "What technologies do you use for software development?",
+
+      answer:
+        "Technology selection depends on project requirements, scalability expectations, security considerations, integration needs, and maintainability. Suitable frontend frameworks, backend technologies, databases, and cloud platforms can be evaluated during project planning.",
+    },
+
+    {
+      question:
+        "Can you integrate software with our existing systems?",
+
+      answer:
+        "API development and system integration can support connections between existing business applications, databases, enterprise platforms, and third-party services. Integration feasibility depends on the available interfaces and technical environment.",
+    },
+
+    {
+      question:
+        "Do you provide software modernization services?",
+
+      answer:
+        "Software modernization can include application assessment, technology upgrades, code refactoring, architecture improvements, and migration strategies designed around existing system requirements and business objectives.",
+    },
+
+    {
+      question:
+        "How long does software development take?",
+
+      answer:
+        "Development timelines depend on project complexity, application features, integration requirements, team size, testing needs, and delivery scope. Estimated milestones can be discussed after understanding your project requirements.",
+    },
+
+    {
+      question:
+        "Do you provide post-development support?",
+
+      answer:
+        "Maintenance and support arrangements can include issue resolution, performance improvements, application updates, and feature enhancements. The support scope and engagement duration can be defined according to your requirements.",
+    },
+
+    {
+      question:
+        "How much does custom software development cost?",
+
+      answer:
+        "Software development costs depend on application complexity, required features, technology stack, integration requirements, development duration, and ongoing support needs. Contact our team to discuss a customized project estimate.",
+    },
+
+    {
+      question:
+        "How can we start a software development project with TekRise?",
+
+      answer:
+        "Contact our team and share your business objectives, application requirements, expected features, existing technology environment, and preferred timelines. We can then discuss suitable development approaches and engagement options.",
+    },
+  ],
+
+  // ================= CTA =================
+
+  cta: {
+    title: "Let's Turn Your Ideas Into Reality.",
+
+    description:
+      "Partner with TekRise to explore customized software development solutions that transform your business requirements into reliable, scalable, and meaningful digital products.",
+
+    buttonText: "Discuss Your Software Project",
   },
 },
 };
