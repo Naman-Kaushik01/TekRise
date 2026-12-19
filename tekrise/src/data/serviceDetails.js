@@ -11,11 +11,20 @@ import {
   Target,
   ClipboardCheck,
   Award,
+  Rocket,
+  Cloud,
+  RefreshCw,
+  Workflow,
+  Zap,
+  Lightbulb,
+  ShieldCheck,
 } from "lucide-react";
 
 import itStaffingImage from "../assets/images/services/it-staffing.webp";
 
 import talentAcquisitionImage from "../assets/images/services/talent-acquisition.webp";
+
+import technologyConsultingImage from "../assets/images/services/technology-consulting.webp";
 
 export const serviceDetails = {
   "it-staffing": {
@@ -466,5 +475,238 @@ export const serviceDetails = {
     buttonText: "Find Your Next Great Hire",
   },
 },
+
+
+"technology-consulting": {
+  // ================= HERO =================
+
+  hero: {
+    title: "Transform Today.",
+
+    highlight: "Innovate Tomorrow.",
+
+    description:
+      "Accelerate your digital journey with strategic technology consulting solutions designed to align innovation, operational efficiency, and technology investments with your business objectives.",
+  },
+
+  // ================= OVERVIEW =================
+
+  overview: {
+    title: "Technology With Purpose.",
+
+    highlight: "Innovation With Impact.",
+
+    paragraphs: [
+      "In today's rapidly evolving digital landscape, businesses need more than technology. They need the right technology strategy to remain competitive, improve operational efficiency, and unlock new opportunities for growth.",
+
+      "At TekRise, our technology consulting approach focuses on understanding your business challenges, evaluating your existing technology environment, and identifying solutions aligned with your organizational objectives.",
+
+      "From digital transformation and cloud adoption to technology modernization and system integration, we help organizations explore practical technology strategies that support sustainable innovation and long-term business development.",
+    ],
+
+    image: technologyConsultingImage,
+
+    imageAlt:
+      "Technology consultants discussing digital transformation and business technology strategies",
+
+    highlights: [
+      "Business-Aligned Technology Strategy",
+      "Digital Transformation Solutions",
+      "Scalable Technology Architecture",
+      "Continuous Innovation & Improvement",
+    ],
+  },
+
+  // ================= KEY OFFERINGS =================
+
+  offerings: [
+    {
+      icon: Target,
+
+      title: "IT Strategy & Advisory",
+
+      description:
+        "Develop technology strategies aligned with your business objectives, operational priorities, technology investments, and long-term organizational vision.",
+    },
+
+    {
+      icon: Rocket,
+
+      title: "Digital Transformation",
+
+      description:
+        "Explore modern digital technologies, automation opportunities, and improved business processes to support organizational transformation and operational efficiency.",
+    },
+
+    {
+      icon: Cloud,
+
+      title: "Cloud Consulting",
+
+      description:
+        "Evaluate cloud adoption opportunities, migration strategies, infrastructure requirements, and scalable cloud architectures aligned with your business needs.",
+    },
+
+    {
+      icon: Network,
+
+      title: "IT Architecture Consulting",
+
+      description:
+        "Design flexible and scalable technology architectures that support system performance, maintainability, integration, and future business requirements.",
+    },
+
+    {
+      icon: RefreshCw,
+
+      title: "Technology Modernization",
+
+      description:
+        "Assess existing applications, legacy systems, and technology infrastructure to identify modernization opportunities and practical improvement strategies.",
+    },
+
+    {
+      icon: Workflow,
+
+      title: "Technology Integration",
+
+      description:
+        "Explore integration strategies that connect business applications, enterprise platforms, APIs, and technology systems to support seamless information exchange.",
+    },
+  ],
+
+  // ================= BUSINESS BENEFITS =================
+
+  benefits: [
+    {
+      icon: Zap,
+
+      title: "Operational Efficiency",
+
+      description:
+        "Identify opportunities to streamline business processes, reduce unnecessary complexity, and improve technology-enabled operations.",
+    },
+
+    {
+      icon: TrendingUp,
+
+      title: "Business Scalability",
+
+      description:
+        "Explore flexible technology solutions designed to accommodate evolving business requirements and future organizational growth.",
+    },
+
+    {
+      icon: Lightbulb,
+
+      title: "Accelerated Innovation",
+
+      description:
+        "Identify relevant emerging technologies and digital opportunities that can support product innovation and business transformation.",
+    },
+
+    {
+      icon: ShieldCheck,
+
+      title: "Informed Technology Decisions",
+
+      description:
+        "Make technology investment decisions based on business requirements, technical feasibility, implementation considerations, and long-term objectives.",
+    },
+  ],
+
+  // ================= INDUSTRIES =================
+
+  industries: [
+    "Information Technology",
+    "Banking & Finance",
+    "Healthcare",
+    "Manufacturing",
+    "Retail & E-Commerce",
+    "Telecommunications",
+    "Logistics & Supply Chain",
+    "Professional Services",
+  ],
+
+  // ================= FAQs =================
+
+  faqs: [
+    {
+      question:
+        "What is technology consulting?",
+
+      answer:
+        "Technology consulting helps organizations evaluate, plan, and implement technology strategies aligned with their business objectives. It can include IT strategy, digital transformation, cloud adoption, system modernization, and technology integration.",
+    },
+
+    {
+      question:
+        "How can TekRise support digital transformation?",
+
+      answer:
+        "Our approach focuses on understanding existing business processes, identifying technology challenges, evaluating digital opportunities, and developing practical strategies aligned with organizational requirements.",
+    },
+
+    {
+      question:
+        "What technology consulting services does TekRise offer?",
+
+      answer:
+        "Our proposed consulting capabilities include IT strategy and advisory, digital transformation, cloud consulting, IT architecture consulting, technology modernization, and technology integration. Specific engagement requirements can be discussed with our team.",
+    },
+
+    {
+      question:
+        "Can TekRise help modernize existing applications and legacy systems?",
+
+      answer:
+        "Technology modernization engagements can include evaluating existing applications, identifying technical limitations, assessing migration opportunities, and recommending modernization strategies based on business and technical requirements.",
+    },
+
+    {
+      question:
+        "Do you provide cloud consulting services?",
+
+      answer:
+        "Cloud consulting can include cloud readiness assessments, infrastructure planning, migration strategies, and architecture recommendations. Platform selection and implementation scope depend on the organization's requirements.",
+    },
+
+    {
+      question:
+        "Can you help integrate different business applications?",
+
+      answer:
+        "Technology integration solutions can support the connection of business applications, APIs, databases, and enterprise platforms. Integration requirements and technical feasibility are evaluated according to the existing technology environment.",
+    },
+
+    {
+      question:
+        "How much does a technology consulting engagement cost?",
+
+      answer:
+        "Consulting costs depend on project complexity, technical requirements, engagement duration, required expertise, and implementation scope. Contact our team to discuss a solution tailored to your requirements.",
+    },
+
+    {
+      question:
+        "How can we get started with TekRise?",
+
+      answer:
+        "Contact our team and share your business objectives, existing technology environment, current challenges, and expected outcomes. We can then discuss suitable consulting and technology engagement options.",
+    },
+  ],
+
+  // ================= CTA =================
+
+  cta: {
+    title: "Let's Build Your Digital Future.",
+
+    description:
+      "Partner with TekRise to explore technology strategies, modern digital solutions, and innovation opportunities aligned with your business vision.",
+
+    buttonText: "Discuss Your Technology Needs",
+  },
+},
+
 
 };
