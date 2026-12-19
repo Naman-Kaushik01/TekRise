@@ -31,6 +31,10 @@ import {
   Bot,
   ChartNoAxesCombined,
   MessagesSquare,
+  Smartphone,
+  TabletSmartphone,
+  Layers,
+  Palette,
 } from "lucide-react";
 
 import itStaffingImage from "../assets/images/services/it-staffing.webp";
@@ -46,6 +50,8 @@ import softwareDevelopmentImage from "../assets/images/services/software-develop
 import healthcareStaffingImage from "../assets/images/services/healthcare-staffing.webp";
 
 import aiEngineeringImage from "../assets/images/services/ai-engineering.webp";
+
+import appDevelopmentImage from "../assets/images/services/app-development.webp";
 
 export const serviceDetails = {
   "it-staffing": {
@@ -1677,6 +1683,253 @@ export const serviceDetails = {
       "Partner with TekRise to explore artificial intelligence, intelligent automation, and innovative AI-powered applications aligned with your business objectives.",
 
     buttonText: "Discuss Your AI Project",
+  },
+},
+
+"app-development": {
+  // ================= HERO =================
+
+  hero: {
+    title: "Powerful Apps.",
+
+    highlight: "Seamless Experiences.",
+
+    description:
+      "Transform your business ideas into intuitive, scalable, and engaging mobile applications designed to enhance user experiences, improve accessibility, and support sustainable business growth.",
+  },
+
+  // ================= OVERVIEW =================
+
+  overview: {
+    title: "Designed for People.",
+
+    highlight: "Built for Performance.",
+
+    paragraphs: [
+      "Mobile applications have become an essential part of how businesses connect with customers, deliver services, and create meaningful digital experiences.",
+
+      "At TekRise, our app development approach combines modern mobile technologies, user-centered design, and software engineering practices to develop applications aligned with your business objectives and user requirements.",
+
+      "From native Android and iOS applications to cross-platform development, enterprise mobility solutions, and ongoing application optimization, we focus on creating reliable, intuitive, and maintainable mobile experiences.",
+    ],
+
+    image: appDevelopmentImage,
+
+    imageAlt:
+      "Mobile application developers collaborating on smartphone application interfaces and digital product development",
+
+    highlights: [
+      "Customized Mobile Applications",
+      "Android & iOS Development",
+      "User-Centered Mobile Experiences",
+      "Scalable & Maintainable Architecture",
+    ],
+  },
+
+  // ================= KEY OFFERINGS =================
+
+  offerings: [
+    {
+      icon: Smartphone,
+
+      title: "Android App Development",
+
+      description:
+        "Design and develop customized Android applications tailored to your business requirements, target audience, device compatibility, and performance expectations.",
+    },
+
+    {
+      icon: TabletSmartphone,
+
+      title: "iOS App Development",
+
+      description:
+        "Develop intuitive and reliable applications for Apple's mobile ecosystem with a focus on user experience, performance, security, and platform-specific design guidelines.",
+    },
+
+    {
+      icon: Layers,
+
+      title: "Cross-Platform Development",
+
+      description:
+        "Build mobile applications using shared codebases and modern cross-platform frameworks to support Android and iOS devices while improving development efficiency and maintainability.",
+    },
+
+    {
+      icon: Palette,
+
+      title: "Mobile UI/UX Development",
+
+      description:
+        "Create visually engaging and user-friendly mobile interfaces through user research, wireframing, interactive prototyping, accessibility considerations, and responsive design.",
+    },
+
+    {
+      icon: Building2,
+
+      title: "Enterprise Mobile Applications",
+
+      description:
+        "Develop customized enterprise mobile applications that support internal business operations, workforce productivity, customer engagement, and organizational workflows.",
+    },
+
+    {
+      icon: Settings,
+
+      title: "App Maintenance & Optimization",
+
+      description:
+        "Support ongoing mobile application improvements through issue resolution, performance optimization, compatibility updates, feature enhancements, and planned maintenance activities.",
+    },
+  ],
+
+  // ================= BUSINESS BENEFITS =================
+
+  benefits: [
+    {
+      icon: UsersRound,
+
+      title: "Enhanced User Experience",
+
+      description:
+        "Deliver intuitive and engaging mobile experiences designed around user expectations, accessibility requirements, and business objectives.",
+    },
+
+    {
+      icon: Zap,
+
+      title: "Performance & Reliability",
+
+      description:
+        "Incorporate appropriate mobile engineering practices, application testing, performance optimization, and reliable system architecture.",
+    },
+
+    {
+      icon: Globe,
+
+      title: "Wider Market Reach",
+
+      description:
+        "Connect with customers across Android and iOS platforms through mobile applications designed around your target audience and business strategy.",
+    },
+
+    {
+      icon: TrendingUp,
+
+      title: "Scalable Mobile Solutions",
+
+      description:
+        "Develop maintainable mobile applications capable of accommodating additional features, evolving user requirements, and future business expansion.",
+    },
+  ],
+
+  // ================= INDUSTRIES =================
+
+  industries: [
+    "Information Technology",
+    "Healthcare",
+    "Banking & Finance",
+    "Retail & E-Commerce",
+    "Education",
+    "Logistics & Supply Chain",
+    "Professional Services",
+    "Telecommunications",
+  ],
+
+  // ================= FAQs =================
+
+  faqs: [
+    {
+      question:
+        "What app development services does TekRise offer?",
+
+      answer:
+        "Our proposed app development capabilities include Android development, iOS development, cross-platform applications, mobile UI/UX development, enterprise mobile applications, and ongoing application maintenance. Specific project requirements can be discussed with our team.",
+    },
+
+    {
+      question:
+        "Do you develop both Android and iOS applications?",
+
+      answer:
+        "Mobile application development can support both Android and iOS platforms. The development approach depends on your target audience, application requirements, budget, performance expectations, and preferred technology stack.",
+    },
+
+    {
+      question:
+        "What is cross-platform app development?",
+
+      answer:
+        "Cross-platform development involves building mobile applications for multiple operating systems using a shared codebase. It can improve development efficiency and simplify maintenance while supporting platform-specific functionality where required.",
+    },
+
+    {
+      question:
+        "What technologies do you use for mobile app development?",
+
+      answer:
+        "Technology selection depends on application requirements and may involve Kotlin, Swift, Flutter, React Native, backend services, cloud platforms, databases, and suitable third-party integrations.",
+    },
+
+    {
+      question:
+        "Can you integrate mobile applications with existing backend systems?",
+
+      answer:
+        "Mobile applications can be integrated with existing backend services, REST APIs, authentication systems, databases, payment services, and enterprise platforms, subject to technical feasibility and security requirements.",
+    },
+
+    {
+      question:
+        "Do you provide mobile application UI/UX design?",
+
+      answer:
+        "Mobile UI/UX development can include user journey planning, wireframing, interface design, interactive prototyping, accessibility considerations, and usability evaluation according to project requirements.",
+    },
+
+    {
+      question:
+        "Can TekRise help publish applications on app stores?",
+
+      answer:
+        "Application deployment support can include preparing release builds, reviewing platform submission requirements, and coordinating publication through Google Play and the Apple App Store. Final approval depends on the respective platform's review process.",
+    },
+
+    {
+      question:
+        "How long does mobile application development take?",
+
+      answer:
+        "Development timelines depend on application complexity, required features, target platforms, backend integration, design requirements, and testing scope. Estimated milestones can be discussed after evaluating your requirements.",
+    },
+
+    {
+      question:
+        "How much does mobile app development cost?",
+
+      answer:
+        "Mobile application development costs depend on application features, design complexity, platform selection, backend requirements, integrations, development duration, and ongoing maintenance needs. Contact our team for a customized project estimate.",
+    },
+
+    {
+      question:
+        "Do you provide support after application launch?",
+
+      answer:
+        "Post-launch support arrangements can include bug fixes, performance improvements, operating system compatibility updates, feature enhancements, and ongoing maintenance according to the agreed engagement scope.",
+    },
+  ],
+
+  // ================= CTA =================
+
+  cta: {
+    title: "Your Next Great App Starts Here.",
+
+    description:
+      "Partner with TekRise to transform your mobile application ideas into intuitive, scalable, and meaningful digital experiences aligned with your business vision.",
+
+    buttonText: "Discuss Your App Project",
   },
 },
 
