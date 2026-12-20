@@ -6,6 +6,7 @@ import { services } from "../data/services";
 import { serviceDetails } from "../data/serviceDetails";
 
 import PageHero from "../components/PageHero";
+import NotFoundPage from "./NotFoundPage";
 
 import ServiceOverview from "../sections/services/detail/ServiceOverview";
 import ServiceOfferings from "../sections/services/detail/ServiceOfferings";
@@ -27,39 +28,8 @@ const ServicePage = () => {
   // Handle invalid service URLs
 
   if (!service) {
-    return (
-      <section className="bg-surface py-24 md:py-32">
-
-        <div className="max-w-3xl mx-auto px-6 text-center">
-
-          <p className="text-7xl font-extrabold text-secondary">
-            404
-          </p>
-
-          <h1 className="mt-5 text-3xl font-extrabold text-primary">
-            Service Not Found
-          </h1>
-
-          <p className="mt-5 text-body">
-            The service you are looking for does not exist.
-          </p>
-
-          <Link
-            to="/services"
-            className="mt-8 inline-flex items-center gap-3 bg-primary text-white px-6 py-4 rounded-lg font-semibold"
-          >
-
-            <ArrowLeft size={18} />
-
-            Back to Services
-
-          </Link>
-
-        </div>
-
-      </section>
-    );
-  }
+  return <NotFoundPage />;
+}
 
   // Basic content for services without detailed data
 

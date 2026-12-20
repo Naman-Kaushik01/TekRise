@@ -444,25 +444,53 @@ const Footer = () => {
 
         {/* ================= COPYRIGHT SECTION ================= */}
 
-        <div className="py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+        
+<div className="border-t border-white/10">
 
-          <p className="text-xs sm:text-sm text-slate-400">
+  <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 px-6 py-6 md:flex-row lg:px-8">
 
-            © {currentYear} TekRise. All rights reserved.
+    {/* Copyright */}
 
-          </p>
+    <p className="text-center text-xs text-white/60 md:text-left">
+      © {new Date().getFullYear()} TekRise.
+      All rights reserved.
+    </p>
 
-          <p className="text-xs sm:text-sm text-slate-400">
+    {/* Legal Links */}
 
-            Connecting Talent.{" "}
+    <div className="flex flex-wrap items-center justify-center gap-5 text-xs text-white/70">
 
-            <span className="text-accent font-medium">
-              Driving Innovation.
-            </span>
+      <Link
+        to="/privacy-policy"
+        className="transition-colors hover:text-accent"
+      >
+        Privacy Policy
+      </Link>
 
-          </p>
+      <span className="hidden h-3 w-px bg-white/20 sm:block" />
 
-        </div>
+      <Link
+        to="/terms-and-conditions"
+        className="transition-colors hover:text-accent"
+      >
+        Terms & Conditions
+      </Link>
+
+      <span className="hidden h-3 w-px bg-white/20 sm:block" />
+
+      <Link
+        to="/contact"
+        className="transition-colors hover:text-accent"
+      >
+        Contact Us
+      </Link>
+
+    </div>
+
+  </div>
+
+</div>
+
 
       </div>
 

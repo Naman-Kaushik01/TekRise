@@ -1,50 +1,52 @@
 
 import { Routes, Route } from "react-router-dom";
+
+// Main Layout
+
+import MainLayout from "./layouts/MainLayout";
+
+// Main Pages
+
+import HomePage from "./pages/HomePage";
 import AboutPage from "./pages/AboutPage";
 import ServicesPage from "./pages/ServicesPage";
 import ServicePage from "./pages/ServicePage";
-import MainLayout from "./layouts/MainLayout";
-import HomePage from "./pages/HomePage";
 import IndustriesPage from "./pages/IndustriesPage";
 import CareersPage from "./pages/CareersPage";
 import ContactPage from "./pages/ContactPage";
-const ComingSoon = ({ title }) => {
-  return (
-    <section className="min-h-[65vh] flex items-center justify-center bg-surface px-6">
 
-      <div className="text-center">
+// Legal Pages
 
-        <span className="text-secondary text-sm font-semibold uppercase tracking-widest">
-          TekRise
-        </span>
+import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
+import TermsPage from "./pages/TermsPage";
 
-        <h1 className="text-4xl md:text-6xl font-extrabold mt-4">
-          {title}
-        </h1>
+// Error Page
 
-        <p className="text-body mt-5">
-          This page is currently under development.
-        </p>
+import NotFoundPage from "./pages/NotFoundPage";
 
-      </div>
-
-    </section>
-  );
-};
-
-function App() {
+const App = () => {
   return (
     <Routes>
 
-      <Route element={<MainLayout />}>
+      <Route path="/" element={<MainLayout />}>
+
+        {/* Homepage */}
 
         <Route index element={<HomePage />} />
 
-        <Route path="about" element={<AboutPage />} />
+        {/* Main Pages */}
 
-        <Route path="services" element={<ServicesPage />}/>
+        <Route
+          path="about"
+          element={<AboutPage />}
+        />
 
-        {/* DYNAMIC SERVICE ROUTES */}
+        <Route
+          path="services"
+          element={<ServicesPage />}
+        />
+
+        {/* Dynamic Service Pages */}
 
         <Route
           path="services/:slug"
@@ -56,22 +58,39 @@ function App() {
           element={<IndustriesPage />}
         />
 
-        <Route path="careers" element={<CareersPage />} />
+        <Route
+          path="careers"
+          element={<CareersPage />}
+        />
 
         <Route
           path="contact"
           element={<ContactPage />}
         />
 
+        {/* Legal Pages */}
+
+        <Route
+          path="privacy-policy"
+          element={<PrivacyPolicyPage />}
+        />
+
+        <Route
+          path="terms-and-conditions"
+          element={<TermsPage />}
+        />
+
+        {/* Invalid Routes */}
+
         <Route
           path="*"
-          element={<ComingSoon title="Page Not Found" />}
+          element={<NotFoundPage />}
         />
 
       </Route>
 
     </Routes>
   );
-}
+};
 
 export default App;

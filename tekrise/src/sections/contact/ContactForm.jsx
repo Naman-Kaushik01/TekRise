@@ -1,9 +1,8 @@
-
 import { useEffect, useState } from "react";
 
 import { useForm } from "react-hook-form";
 
-import { useSearchParams } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 
 import {
   ArrowUpRight,
@@ -511,6 +510,20 @@ const ContactForm = () => {
 
                 <FieldError error={errors.message} />
               </div>
+
+            <p className="text-xs leading-6 text-body">
+                For information about how personal data
+                may be handled, please read our{" "}
+                <Link
+                    to="/privacy-policy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-secondary hover:underline"
+                >
+                    Privacy Policy
+                </Link>
+                .
+            </p>
 
               {/* Information Notice */}
 
