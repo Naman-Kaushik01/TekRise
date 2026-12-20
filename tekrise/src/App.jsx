@@ -6,6 +6,7 @@ import ServicePage from "./pages/ServicePage";
 import MainLayout from "./layouts/MainLayout";
 import HomePage from "./pages/HomePage";
 import IndustriesPage from "./pages/IndustriesPage";
+import CareersPage from "./pages/CareersPage";
 
 const ComingSoon = ({ title }) => {
   return (
@@ -55,10 +56,7 @@ function App() {
           element={<IndustriesPage />}
         />
 
-        <Route
-          path="careers"
-          element={<ComingSoon title="Careers" />}
-        />
+        <Route path="careers" element={<CareersPage />} />
 
         <Route
           path="contact"
