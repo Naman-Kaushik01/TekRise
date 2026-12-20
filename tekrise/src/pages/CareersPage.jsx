@@ -2,11 +2,8 @@
 import PageHero from "../components/PageHero";
 
 import CareerIntro from "../sections/careers/CareerIntro";
-
 import CareerBenefits from "../sections/careers/CareerBenefits";
-
 import JobOpenings from "../sections/careers/JobOpenings";
-
 import RecruitmentProcess from "../sections/careers/RecruitmentProcess";
 
 import CTASection from "../sections/home/CTASection";
@@ -14,8 +11,6 @@ import CTASection from "../sections/home/CTASection";
 const CareersPage = () => {
   return (
     <>
-      {/* Careers Hero */}
-
       <PageHero
         label="Careers at TekRise"
         title="Your Talent. Your Future."
@@ -28,23 +23,13 @@ const CareersPage = () => {
         ]}
       />
 
-      {/* Career Introduction */}
-
       <CareerIntro />
-
-      {/* Career Benefits */}
 
       <CareerBenefits />
 
-      {/* Current Job Openings */}
-
       <JobOpenings />
 
-      {/* Recruitment Process */}
-
       <RecruitmentProcess />
-
-      {/* Call to Action */}
 
       <CTASection />
     </>
