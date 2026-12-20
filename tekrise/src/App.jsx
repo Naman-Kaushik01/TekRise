@@ -7,7 +7,7 @@ import MainLayout from "./layouts/MainLayout";
 import HomePage from "./pages/HomePage";
 import IndustriesPage from "./pages/IndustriesPage";
 import CareersPage from "./pages/CareersPage";
-
+import ContactPage from "./pages/ContactPage";
 const ComingSoon = ({ title }) => {
   return (
     <section className="min-h-[65vh] flex items-center justify-center bg-surface px-6">
@@ -60,7 +60,7 @@ function App() {
 
         <Route
           path="contact"
-          element={<ComingSoon title="Contact Us" />}
+          element={<ContactPage />}
         />
 
         <Route
