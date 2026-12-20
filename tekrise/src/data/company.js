@@ -29,13 +29,13 @@ export const company = {
   services: services.map((service) => service.title),
 
   contact: {
-    email: "",
-    phone: "",
-    address: "",
+    email: "abc@tekrise.com",
+    phone: "238483993",
+    address: "Collegeville, Pennsylvania, USA",
   },
 
   socialLinks: {
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/company/tekrise-llc/home/",
     instagram: "",
     facebook: "",
   },
